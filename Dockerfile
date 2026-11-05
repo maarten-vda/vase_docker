@@ -16,7 +16,7 @@ RUN pip install --no-cache-dir \
 # VASE 0.5.1 (tag 0.5.1), pinned to its underlying commit
 ARG VASE_REF=f939cb527d72d852cb0919a57332110c15c5fd4a
 RUN pip install --no-cache-dir --no-deps \
-        https://github.com/david-a-parry/vase/archive/${VASE_REF}.tar.gz
+        https://github.com/maarten-vda/vase/archive/${VASE_REF}.tar.gz
 
 # Build-time sanity check
 RUN vase --help > /dev/null \
