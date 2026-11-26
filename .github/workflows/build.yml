@@ -24,7 +24,7 @@ jobs:
           platforms: linux/amd64
           push: true
           provenance: false
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/vase:0.5.1
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/vase:0.5.2
 
       - name: Show digest
         run: echo "${{ steps.build.outputs.digest }}"
